@@ -1,0 +1,17 @@
+{
+  "year": 2022,
+  "economies_in_catalog": 217,
+  "missing_capital": 142,
+  "missing_trading": 142,
+  "paired_economies": 74,
+  "spearman_rho": 0.7392077008515363,
+  "extreme_permutations": 0,
+  "permutations": 10000,
+  "seed": 42,
+  "p_value": 9.999000099990002e-05,
+  "alpha": 0.05,
+  "medians": {
+    "capital_gdp": 29.971972864731597,
+    "traded_gdp": 2.4105245810146902
+  }
+}

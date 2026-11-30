@@ -1,0 +1,152 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Главное меню" id="screen1">
+    <mxGraphModel page="1" pageWidth="500" pageHeight="360" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#f1f5f9;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="0" y="0" width="490" height="344" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="Главное меню" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#dceaf2;strokeColor=#94a3b8;fontSize=24;fontStyle=1;">
+          <mxGeometry as="geometry" x="0" y="0" width="490" height="52" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" value="/start" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#d9f1e7;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="130" y="66" width="340" height="45" />
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="Инвестиции · данные Московской биржи&#10;Введите тикер или название.&#10;Акции · Индексы · Наблюдение" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="18" y="124" width="452" height="105" />
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" value="Акция SBER       Индекс IMOEX" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#e2edf7;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="18" y="239" width="452" height="39" />
+        </mxCell>
+        <mxCell id="7" parent="1" vertex="1" value="Наблюдение       Настройки" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#e2edf7;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="18" y="285" width="452" height="39" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Поиск по названию" id="screen2">
+    <mxGraphModel page="1" pageWidth="500" pageHeight="360" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#f1f5f9;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="0" y="0" width="490" height="344" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="Поиск по названию" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#dceaf2;strokeColor=#94a3b8;fontSize=24;fontStyle=1;">
+          <mxGeometry as="geometry" x="0" y="0" width="490" height="52" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" value="Сбербанк" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#d9f1e7;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="130" y="66" width="340" height="45" />
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="Выберите инструмент&#10;Московской биржи." style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="18" y="124" width="452" height="105" />
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" value="SBER · Сбербанк" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#e2edf7;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="18" y="239" width="452" height="39" />
+        </mxCell>
+        <mxCell id="7" parent="1" vertex="1" value="SBERP · Сбербанк-п" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#e2edf7;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="18" y="285" width="452" height="39" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Карточка инструмента" id="screen3">
+    <mxGraphModel page="1" pageWidth="500" pageHeight="360" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#f1f5f9;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="0" y="0" width="490" height="344" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="Карточка инструмента" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#dceaf2;strokeColor=#94a3b8;fontSize=24;fontStyle=1;">
+          <mxGeometry as="geometry" x="0" y="0" width="490" height="52" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" value="/quote IMOEX" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#d9f1e7;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="130" y="66" width="340" height="45" />
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="Индекс МосБиржи (IMOEX) · Индекс&#10;Значение: 3000,00 п. (пример)&#10;Данные с задержкой" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="18" y="124" width="452" height="105" />
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" value="Добавить в наблюдение" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#e2edf7;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="18" y="239" width="452" height="39" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Наблюдение" id="screen4">
+    <mxGraphModel page="1" pageWidth="500" pageHeight="360" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#f1f5f9;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="0" y="0" width="490" height="344" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="Наблюдение" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#dceaf2;strokeColor=#94a3b8;fontSize=24;fontStyle=1;">
+          <mxGeometry as="geometry" x="0" y="0" width="490" height="52" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" value="/watch" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#d9f1e7;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="130" y="66" width="340" height="45" />
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="Список наблюдения" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="18" y="124" width="452" height="105" />
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" value="IMOEX" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#e2edf7;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="18" y="239" width="452" height="39" />
+        </mxCell>
+        <mxCell id="7" parent="1" vertex="1" value="SBER" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#e2edf7;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="18" y="285" width="452" height="39" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Настройки" id="screen5">
+    <mxGraphModel page="1" pageWidth="500" pageHeight="360" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#f1f5f9;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="0" y="0" width="490" height="344" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="Настройки" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#dceaf2;strokeColor=#94a3b8;fontSize=24;fontStyle=1;">
+          <mxGeometry as="geometry" x="0" y="0" width="490" height="52" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" value="/settings" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#d9f1e7;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="130" y="66" width="340" height="45" />
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="Формат карточки: подробный." style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="18" y="124" width="452" height="105" />
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" value="Подробно                 Кратко" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#e2edf7;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="18" y="239" width="452" height="39" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Ошибка сервиса" id="screen6">
+    <mxGraphModel page="1" pageWidth="500" pageHeight="360" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#f1f5f9;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="0" y="0" width="490" height="344" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="Ошибка сервиса" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#dceaf2;strokeColor=#94a3b8;fontSize=24;fontStyle=1;">
+          <mxGeometry as="geometry" x="0" y="0" width="490" height="52" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" value="/quote SBER" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#d9f1e7;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="130" y="66" width="340" height="45" />
+        </mxCell>
+        <mxCell id="5" parent="1" vertex="1" value="Биржа не ответила.&#10;Повторите запрос позже." style="rounded=1;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="18" y="124" width="452" height="105" />
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" value="Акция SBER       Индекс IMOEX" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#e2edf7;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="18" y="239" width="452" height="39" />
+        </mxCell>
+        <mxCell id="7" parent="1" vertex="1" value="Наблюдение       Настройки" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#e2edf7;strokeColor=#94a3b8;fontSize=20;fontStyle=0;">
+          <mxGeometry as="geometry" x="18" y="285" width="452" height="39" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
